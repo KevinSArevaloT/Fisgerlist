@@ -1,0 +1,358 @@
+.blep {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: beige;
+  font-size: clamp(100px, 18vw, 240px);
+  text-align: center;
+  animation: aparecerBienvenidos 1.5s ease-out forwards;
+}
+
+@keyframes aparecerBienvenidos {
+    from {
+        opacity: 0; 
+        transform: translateY(30px); 
+    }
+    to {
+        opacity: 1;    
+        transform: translateY(0); 
+    }
+}
+
+.eslogan_home {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: beige;
+    font-size: 1.8rem;
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    animation: aparecerBienvenidos 1.5s ease-out forwards;
+}
+
+.mig{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: beige;
+    font-style: italic;
+    animation: aparecerBienvenidos 1.5s ease-out forwards;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img{
+    width: 90px;
+    height: 90px;
+    margin-bottom: 20px;
+}
+
+.contenedor_pagina{
+    background: linear-gradient(to right, orange, #af5500, orange);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.glen {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 60px 40px;
+    align-items: stretch;
+    background-color: #ddb892;
+}
+
+.columna {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-width: 0;
+    background-color: #fcf3ea;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid beige;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.columna:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.columna h3 {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #111111;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.columna p {
+    font-size: 0.95rem;
+    color: #444444;
+    line-height: 1.6;
+    max-width: 280px;
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.descripcion {
+    width: 100%;
+    max-width: none;
+    background-color: #562a0e;
+    margin: 0;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.descripcion h2 {
+    font-size: 2.2rem;
+    color: beige;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.descripcion h3 {
+    font-size: 1.15rem;
+    color: beige;
+    line-height: 1.6;
+    font-weight: normal;
+    max-width: 800px; 
+    margin: 0 auto; 
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Info_portal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    background-color: #af5500; 
+    padding: 40px 10%; 
+}
+
+.Portal_img {
+    flex: 1;
+    max-width: 50%;
+}
+
+.Portal_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.portales {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.portales h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: beige;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.portales p {
+    font-size: 1rem;
+    color: beige;
+    line-height: 1.6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Info_tf2 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    background-color: beige; 
+    padding: 40px 10%; 
+}
+
+.tf2_img {
+    flex: 1;
+    max-width: 50%;
+}
+
+.tf2_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.tf2 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.tf2 h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #af5500;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.tf2 p {
+    font-size: 1rem;
+    color: #af5500;
+    line-height: 1.6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.Info_left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    background-color: #af5500; 
+    padding: 40px 10%; 
+}
+
+.left_img {
+    flex: 1;
+    max-width: 50%;
+}
+
+.left_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+}
+
+.left h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: beige;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.left p {
+    font-size: 1rem;
+    color: beige;
+    line-height: 1.6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.ken {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    background-color: #3b1a06;
+    padding: 40px 10%;
+}
+
+.ken_info {
+    flex: 1;
+    text-align: center;
+}
+
+.ken_info h2 {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #af5500;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+.ken_img {
+    flex: 1;
+    max-width: 50%;
+}
+
+.ken_img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.ken_info p {
+    font-size: 1rem;
+    color: beige;
+    line-height: 1.6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.ken h3 {
+    font-size: 40px;
+    color: rgb(247, 181, 0);
+    line-height: 1.6;
+    font-weight: normal;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@media (max-width: 768px) {
+    .glen {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+    
+    .Info_portal,
+    .Info_tf2,
+    .Info_left {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+    
+    .portales,
+    .left {
+        text-align: center;
+    }
+
+    .Portal_img,
+    .tf2_img,
+    .left_img,
+    .ken_img {
+        max-width: 100%;
+    }
+}
